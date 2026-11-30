@@ -1,0 +1,157 @@
+{
+  "cpu": "AMD Ryzen 5 5500U",
+  "peak_gflops": 652.8,
+  "peak_bw_gbs": 51.2,
+  "ridge_point": 12.75,
+  "single_sample_latency": {
+    "cold_start_ms": 37.378,
+    "p50_ms": 1.298,
+    "p95_ms": 2.13,
+    "p99_ms": 2.652,
+    "mean_ms": 1.391,
+    "std_ms": 0.404
+  },
+  "batch_scaling": [
+    {
+      "batch_size": 1,
+      "latency_ms": 1.739,
+      "throughput_img_s": 575.2
+    },
+    {
+      "batch_size": 2,
+      "latency_ms": 2.213,
+      "throughput_img_s": 903.9
+    },
+    {
+      "batch_size": 4,
+      "latency_ms": 2.398,
+      "throughput_img_s": 1668.1
+    },
+    {
+      "batch_size": 8,
+      "latency_ms": 5.694,
+      "throughput_img_s": 1404.9
+    },
+    {
+      "batch_size": 16,
+      "latency_ms": 5.854,
+      "throughput_img_s": 2733.3
+    },
+    {
+      "batch_size": 32,
+      "latency_ms": 8.885,
+      "throughput_img_s": 3601.6
+    },
+    {
+      "batch_size": 64,
+      "latency_ms": 11.967,
+      "throughput_img_s": 5347.9
+    },
+    {
+      "batch_size": 128,
+      "latency_ms": 25.38,
+      "throughput_img_s": 5043.4
+    }
+  ],
+  "thread_scaling": [
+    {
+      "threads": 1,
+      "p50_ms": 1.278,
+      "speedup": 1.0
+    },
+    {
+      "threads": 2,
+      "p50_ms": 1.034,
+      "speedup": 1.24
+    },
+    {
+      "threads": 4,
+      "p50_ms": 1.103,
+      "speedup": 1.16
+    },
+    {
+      "threads": 8,
+      "p50_ms": 1.332,
+      "speedup": 0.96
+    },
+    {
+      "threads": 12,
+      "p50_ms": 1.65,
+      "speedup": 0.77
+    }
+  ],
+  "roofline": [
+    {
+      "workload": "MatMul 128x128",
+      "ai": 21.33,
+      "gflops": 35.17,
+      "bandwidth_gbs": null,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 256x256",
+      "ai": 42.67,
+      "gflops": 62.24,
+      "bandwidth_gbs": null,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 512x512",
+      "ai": 85.33,
+      "gflops": 49.42,
+      "bandwidth_gbs": null,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 1024x1024",
+      "ai": 170.67,
+      "gflops": 108.09,
+      "bandwidth_gbs": null,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 2048x2048",
+      "ai": 341.33,
+      "gflops": 173.06,
+      "bandwidth_gbs": null,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "Element-wise Add (10M)",
+      "ai": 0.0833,
+      "gflops": 0.702,
+      "bandwidth_gbs": 8.42,
+      "classification": "Memory-Bound"
+    }
+  ],
+  "codecarbon": {
+    "training_1_epoch": {
+      "duration_sec": 54.24,
+      "energy_kwh": 0.000277,
+      "co2_grams": 0.1632
+    },
+    "inference_50k_images": {
+      "duration_sec": 27.81,
+      "energy_kwh": 0.00014,
+      "co2_grams": 0.0822
+    }
+  },
+  "runtime_comparison": {
+    "pytorch_trial_p50s_ms": [
+      0.861,
+      0.843,
+      1.141
+    ],
+    "onnx_trial_p50s_ms": [
+      0.186,
+      0.203,
+      0.182
+    ],
+    "pytorch_mean_ms": 0.949,
+    "pytorch_std_ms": 0.136,
+    "onnx_mean_ms": 0.19,
+    "onnx_std_ms": 0.009,
+    "difference_ms": 0.758,
+    "exceeds_variation": true
+  }
+}
