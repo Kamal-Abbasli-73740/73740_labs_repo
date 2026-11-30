@@ -1,0 +1,31 @@
+{
+  "project": "Offline Tennis Shot Classification on CPU",
+  "student_id": "73740",
+  "data_source": "synthetic_tennis_fallback",
+  "splits_train_val_test": [
+    336,
+    72,
+    72
+  ],
+  "classes": [
+    "Forehand",
+    "Backhand",
+    "Serve",
+    "Ready_Idle"
+  ],
+  "input_shape": [
+    1,
+    3,
+    128,
+    128
+  ],
+  "epochs": 6,
+  "parameters": 192228,
+  "test_accuracy_pct": 100.0,
+  "model_size_mb": 0.738,
+  "cpu_latency_ms": 4.546,
+  "meets_proposal_constraints": {
+    "size_under_5mb": true,
+    "latency_under_50ms": true
+  }
+}

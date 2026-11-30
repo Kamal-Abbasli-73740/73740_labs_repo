@@ -1,0 +1,68 @@
+{
+  "backend": "onednn",
+  "manual_quantization_conv2": {
+    "8bit": {
+      "per_tensor_mse": 3.7491292914637597e-07,
+      "per_channel_mse": 2.0297592584483937e-07
+    },
+    "4bit": {
+      "per_tensor_mse": 0.00012185560626676306,
+      "per_channel_mse": 6.744376150891185e-05
+    },
+    "2bit": {
+      "per_tensor_mse": 0.003961206879466772,
+      "per_channel_mse": 0.0029791027773171663
+    }
+  },
+  "onnx_validation": {
+    "max_abs_diff": 2.86102294921875e-06,
+    "within_1e_4": true,
+    "ort_latency_ms": 0.284,
+    "pytorch_latency_ms": 1.457,
+    "onnx_size_mb": 3.836
+  },
+  "variants": [
+    {
+      "name": "Baseline FP32",
+      "acc": 89.91,
+      "size_mb": 3.838,
+      "latency_ms": 1.457
+    },
+    {
+      "name": "Pruned FP32 (50%)",
+      "acc": 89.87,
+      "size_mb": 1.906,
+      "latency_ms": 1.053
+    },
+    {
+      "name": "Distilled FP32 (100k)",
+      "acc": 87.96,
+      "size_mb": 0.395,
+      "latency_ms": 0.593
+    },
+    {
+      "name": "Dynamic Quant INT8",
+      "acc": 89.93,
+      "size_mb": 1.032,
+      "latency_ms": 2.227
+    },
+    {
+      "name": "Static Quant INT8",
+      "acc": 89.75,
+      "size_mb": 0.977,
+      "latency_ms": 2.767
+    },
+    {
+      "name": "Pruned + Static INT8",
+      "acc": 89.71,
+      "size_mb": 0.492,
+      "latency_ms": 2.544
+    },
+    {
+      "name": "Distilled + Static INT8",
+      "acc": 83.83,
+      "size_mb": 0.108,
+      "latency_ms": 1.967
+    }
+  ]
+}
