@@ -1,0 +1,82 @@
+{
+  "baseline": {
+    "params": 1005170,
+    "acc": 89.91,
+    "dense_mb": 3.838,
+    "latency_ms": 1.859
+  },
+  "sparsities": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "global_accs": [
+    89.91,
+    90.92,
+    91.09,
+    90.69,
+    90.67,
+    90.18
+  ],
+  "layer_accs": [
+    89.91,
+    91.09,
+    90.87,
+    89.61,
+    86.08,
+    80.29
+  ],
+  "struct_ratios": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "struct_accs": [
+    89.91,
+    90.7,
+    90.76,
+    89.87
+  ],
+  "unstructured_90": {
+    "nonzero_params": 100908,
+    "acc": 90.67,
+    "dense_mb": 3.838,
+    "sparse_mb": 2.105,
+    "latency_ms": 1.82
+  },
+  "unstructured_95": {
+    "nonzero_params": 50672,
+    "acc": 90.18,
+    "dense_mb": 3.838,
+    "sparse_mb": 1.096,
+    "latency_ms": 1.276
+  },
+  "structured_25": {
+    "params": 750418,
+    "acc": 90.76,
+    "dense_mb": 2.866,
+    "latency_ms": 1.059
+  },
+  "structured_50": {
+    "params": 498546,
+    "acc": 89.87,
+    "dense_mb": 1.906,
+    "latency_ms": 0.92
+  },
+  "student_plain": {
+    "params": 102708,
+    "acc": 88.76,
+    "dense_mb": 0.395,
+    "latency_ms": 0.74
+  },
+  "student_distilled": {
+    "params": 102708,
+    "acc": 87.96,
+    "dense_mb": 0.395,
+    "latency_ms": 1.113
+  }
+}
